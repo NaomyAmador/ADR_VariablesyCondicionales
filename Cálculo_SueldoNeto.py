@@ -54,3 +54,11 @@ if respuesta_doblesueldo == "si":
     doble_sueldo = sueldo_bruto * 2
 else: doble_sueldo = None
 print("")
+
+#Cálculos - Llamada de Funciones
+descuento_tss = calcular_tss(sueldo_bruto)
+descuento_isr = calcular_isr(sueldo_bruto)
+sueldo_neto = calcular_sueldo_neto(sueldo_bruto, descuento_tss, descuento_isr, otros_descuentos)
+
+bonificacion = sueldo_bruto * bonificacion_porcentaje
+sueldo_neto_final = sueldo_neto + bonificacion
