@@ -30,3 +30,11 @@ sueldo_bruto = float(input("Primero, ingrese su sueldo bruto: "))
 if sueldo_bruto <= 0:
     print("Asegúrese de ingresar datos ingresados sean válidos (distintos y mayores a 0)")
 print("")
+
+#Determinar bonificación correspondiente
+fecha_ingreso = float(input("Dígame, ¿cuántos años usted lleva en su empresa? "))
+if fecha_ingreso < 5:
+    bonificacion_porcentaje = 0.25 #25% de bonificación
+elif fecha_ingreso >= 5:
+    bonificacion_porcentaje = 0.50 #50% de bonificación
+print("")
