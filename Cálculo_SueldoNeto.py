@@ -47,3 +47,10 @@ if respuesta_descuentos == "si":
     otros_descuentos = sueldo_bruto * descuento_decimal
 else: otros_descuentos = 0
 print("")
+
+#Preguntar si desea calcular el doble sueldo (solo informativo)
+respuesta_doblesueldo = doble_sueldo = input("Ahora, quieres que se vea el doble sueldo en estos cálculos? (si/no): ")
+if respuesta_doblesueldo == "si":
+    doble_sueldo = sueldo_bruto * 2
+else: doble_sueldo = None
+print("")
