@@ -32,7 +32,7 @@ if sueldo_bruto <= 0:
 print("")
 
 #Determinar bonificación correspondiente
-fecha_ingreso = float(input("Dígame, ¿cuántos años usted lleva en su empresa? "))
+fecha_ingreso = float(input("Dígame, ¿Cuántos años usted lleva en la empresa? "))
 if fecha_ingreso < 5:
     bonificacion_porcentaje = 0.25 #25% de bonificación
 elif fecha_ingreso >= 5:
@@ -49,7 +49,7 @@ else: otros_descuentos = 0
 print("")
 
 #Preguntar si desea calcular el doble sueldo (solo informativo)
-respuesta_doblesueldo = doble_sueldo = input("Ahora, quieres que se vea el doble sueldo en estos cálculos? (si/no): ")
+respuesta_doblesueldo = doble_sueldo = input("Ahora, ¿Quiere que se vea el doble sueldo en estos cálculos? (si/no): ")
 if respuesta_doblesueldo == "si":
     doble_sueldo = sueldo_bruto * 2
 else: doble_sueldo = None
@@ -62,3 +62,21 @@ sueldo_neto = calcular_sueldo_neto(sueldo_bruto, descuento_tss, descuento_isr, o
 
 bonificacion = sueldo_bruto * bonificacion_porcentaje
 sueldo_neto_final = sueldo_neto + bonificacion
+
+#Resultados Finales de los Cálculos
+print("═══════ ⋆Resultados⋆ ═══════")
+print("Sueldo bruto:", sueldo_bruto)
+print("Descuento del Seguridad Social (TSS)", descuento_tss)
+print("Descuento Impuesto sobre Renta (ISR):", descuento_isr)
+print("Otros descuentos:", otros_descuentos)
+print("Bonificación:", bonificacion_porcentaje)
+print("")
+
+print("Sueldo neto antes de la bonificación aplicada: ", sueldo_neto)
+print("Bonificación aplicada:", bonificacion)
+if doble_sueldo:
+    print("Doble sueldo estimado:", doble_sueldo)
+print("")
+
+print("︵‿︵‿୨Sueldo Neto Final (Bonificación Aplicada)୧‿︵‿︵")
+print("Resultado: ", sueldo_neto_final)
