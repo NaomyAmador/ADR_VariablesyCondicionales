@@ -38,3 +38,12 @@ if fecha_ingreso < 5:
 elif fecha_ingreso >= 5:
     bonificacion_porcentaje = 0.50 #50% de bonificación
 print("")
+
+#Obtener el los descuentos extras a considerar del empleado (si aplica)
+respuesta_descuentos = input("Ahora díganos, ¿Desea aplicar otros descuentos al cálculo? (si/no): ")
+if respuesta_descuentos == "si":
+    porcentaje_descuento = float(input("Perfecto, ingrese los descuentos que desea que sean cáculados en este proceso (%): "))
+    descuento_decimal = convertir_decimal(porcentaje_descuento)
+    otros_descuentos = sueldo_bruto * descuento_decimal
+else: otros_descuentos = 0
+print("")
