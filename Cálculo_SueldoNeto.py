@@ -18,3 +18,15 @@ def calcular_isr(sueldo_bruto):
 def calcular_sueldo_neto(sueldo_bruto, descuento_tss, descuento_isr, otros_descuentos):
     sueldo_neto = sueldo_bruto - descuento_tss - descuento_isr - otros_descuentos
     return sueldo_neto
+
+#Programa Principal - Interacción con el Usuario (4to requerimiento de la tarea)
+print("•┈••✦ The Ordinary Family - Sistema de Cálculo de Sueldo Neto en la Empresa ✦••┈•")
+print("Hola Trabajador/a, para iniciar necesitamos que ingreses los siguientes datos...")
+print("")
+
+print(" ∘₊✧─ Contesta las siguientes preguntas ─✧₊∘")
+#Obtener el sueldo bruto del empleado
+sueldo_bruto = float(input("Primero, ingrese su sueldo bruto: "))
+if sueldo_bruto <= 0:
+    print("Asegúrese de ingresar datos ingresados sean válidos (distintos y mayores a 0)")
+print("")
